@@ -11,9 +11,10 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
 
-  
+background(255,255,255)
+
+ellipse()
 
 }
 
