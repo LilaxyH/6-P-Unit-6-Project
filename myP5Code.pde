@@ -12,9 +12,11 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
 
-background(255,255,255)
+background(144, 206, 219);
 
-ellipse()
+fill(24, 22, 17);
+quad(0,400,0,220,200,290,400,400);
+
 
 }
 
